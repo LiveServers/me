@@ -1,5 +1,5 @@
 {
-  "name": "kyole",
+  "name": "me",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
