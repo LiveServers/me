@@ -9,6 +9,7 @@ app/icons.json
 Brian-Kyole.zip
 .vercel/
 .npmrc
+!/.npmrc
 *.pem
 *.key
 *.p12
