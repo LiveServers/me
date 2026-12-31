@@ -1,0 +1,43 @@
+{
+  "name": "kyole",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "vitest run tests/unit.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app lib content tests",
+    "e2e": "playwright test",
+    "seed": "node --experimental-strip-types scripts/seed.mjs",
+    "prebuild": "node scripts/icons.mjs",
+    "predev": "node scripts/icons.mjs",
+    "postinstall": "node scripts/icons.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.5.7",
+    "lucide-react": "^0.500.0",
+    "motion": "^12",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanity": "^4",
+    "simple-icons": "11.15.0",
+    "styled-components": "^6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "postcss": "^8",
+    "prettier": "^3",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5",
+    "typescript-eslint": "^8",
+    "vitest": "5.1.2"
+  }
+}

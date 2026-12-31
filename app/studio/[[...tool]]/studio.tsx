@@ -1,0 +1,6 @@
+"use client";
+import dynamic from "next/dynamic";
+export default dynamic(() => import("./editor"), {
+  ssr: false,
+  loading: () => <p>Loading Studio…</p>,
+});
